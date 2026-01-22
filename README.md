@@ -19,6 +19,10 @@ A macOS menu bar application that monitors AI coding assistant usage quotas. Kee
   <em>Dark Mode &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Light Mode</em>
 </p>
 
+<p align="center">
+  <img src="docs/Screenshot-copy.png" alt="ClaudeBar CLI Theme" width="380"/>
+</p>
+
 ### CLI Theme
 
 <p align="center">
